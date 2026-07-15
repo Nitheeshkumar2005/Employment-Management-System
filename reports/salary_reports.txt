@@ -1,0 +1,12 @@
+
+========== REPORT MENU ==========
+1. Salary Report
+2. Department Report
+Enter Choice : 1
+
+========== SALARY REPORT ==========
+Total Employees : 2
+Total Salary    : ₹200000.00
+Average Salary  : ₹100000.00
+Highest Salary  : ₹100000.00 (Nitheesh kumar)
+Lowest Salary   : ₹100000.00 (Nitheesh kumar)

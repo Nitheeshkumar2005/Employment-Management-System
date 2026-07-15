@@ -1,0 +1,27 @@
+========== REPORT MENU ==========
+1. Salary Report
+2. Department Report
+Enter Choice : 1
+
+========== SALARY REPORT ==========
+Total Employees : 2
+Total Salary    : ₹200000.00
+Average Salary  : ₹100000.00
+Highest Salary  : ₹100000.00 (Nitheesh kumar)
+Lowest Salary   : ₹100000.00 (Nitheesh kumar)
+
+========== EMPLOYEE MANAGEMENT SYSTEM ==========
+1. Add Employee
+2. View Employees
+3. Search Employee
+4. Update Employee
+5. Delete Employee
+6. Generate Reports
+7. Save Employees
+8. Load Employees
+9. Exit
+Enter your choice : 2
+ID       NAME               DEPARTMENT      POSITION           SALARY       JOIN DATE
+-------------------------------------------------------------------------------
+002      Nitheesh kumar     FULL STACK DEVEPER DEVOLPER           ₹100000.00  07-07-2027
+001      vijay kumar        IT              HR                 ₹100000.00  07-08-2026
